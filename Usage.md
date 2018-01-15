@@ -4,7 +4,8 @@ First, download autojunk.exe.
 
 Than put it in your folder, where is your project written in (C++ or C#) located.
 
-![](http://prntscr.com/i0ulnx)
+![](http://prntscr.com/i0ulnx)![dsgsdg](http://prntscr.com/i0ulnx)
+
 
 Than run the application. 
 
