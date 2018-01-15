@@ -1,6 +1,9 @@
 Welcome to the AutoJunk_cpp_csharp wiki! (For Version 0.5.7)
 
-First, download autojunk.exe. (How to download: [https://github.com/loomne/AutoJunk_cpp_csharp/wiki/How-to-download%3F](https://github.com/loomne/AutoJunk_cpp_csharp/wiki/How-to-download%3F))
+First, download autojunk.exe. 
+
+(How to download: [https://github.com/loomne/AutoJunk_cpp_csharp/wiki/How-to-download%3F](https://github.com/loomne/AutoJunk_cpp_csharp/wiki/How-to-download%3F))
+
 Than put it in your folder, where is your project written in (C++ or C#) located.
 
 ![](https://i.gyazo.com/eea8a79ac977f9f618db94fdd599b21b.png)
